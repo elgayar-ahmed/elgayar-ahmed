@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Ahmed Elgayar<br><br>Odoo Application Consultant & Process Automation Enthusiast turning business bottlenecks into clean ERP workflows (O2C, P2P, CRM, Sales, Inventory, Accounting & POS).<br><br>- 💼 **Background:** Direct Sales Supervisor & Operations Leader + DEPI Odoo Graduate<br>- 🛠️ **Building:** PrimeLap™ (Retail & Warranty Odoo Solution) & NEXTRIX (ERP + AI Concepts)<br>- 🌱 **Currently Exploring:** AI-driven automation & Supply Chain Management (CPIM)<br>- 📬 **Reach me:** elgayar.ahmed82@gmail.com | [LinkedIn](https://www.linkedin.com/in/elgayar-ahmed/)
+### Ahmed ElGayar<br><br>Odoo Application Consultant & Process Automation Enthusiast turning business bottlenecks into clean ERP workflows (O2C, P2P, CRM, Sales, Inventory, Accounting & POS).<br><br>- 💼 **Background:** Direct Sales Supervisor & Operations Leader + DEPI Odoo Graduate<br>- 🛠️ **Building:** PrimeLap™ (Retail & Warranty Odoo Solution) & NEXTRIX (ERP + AI Concepts)<br>- 🌱 **Currently Exploring:** AI-driven automation & Supply Chain Management (CPIM)<br>- 📬 **Reach me:** elgayar.ahmed82@gmail.com | [LinkedIn](https://www.linkedin.com/in/elgayar-ahmed/)
 
 
 ## 🌐 Socials:
